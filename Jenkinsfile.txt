@@ -1,0 +1,31 @@
+pipeline {
+    agent any
+
+    stages {
+
+        stage('Clone Repository') {
+            steps {
+                echo 'Repository cloned from GitHub'
+            }
+        }
+
+        stage('Build') {
+            steps {
+                echo 'Building Smart Theatre System'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo 'Running seat reservation tests'
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo 'Deployment simulation complete'
+            }
+        }
+
+    }
+}
